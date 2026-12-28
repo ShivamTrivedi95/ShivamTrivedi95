@@ -27,8 +27,8 @@ They all open in your browser, with no account.
       <p><b><a href="https://shivamtrivedi95.github.io/fieldnotes/">Fieldnotes</a></b> · <a href="https://github.com/ShivamTrivedi95/fieldnotes">code</a><br>A journal for the bugs you fix. It hides your private words before you share.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://shivamtrivedi95.github.io/steadline/"><img src="https://raw.githubusercontent.com/ShivamTrivedi95/steadline/main/docs/banner.png" alt="Steadline, a project plan as a list, a board and a Gantt chart"></a>
-      <p><b><a href="https://shivamtrivedi95.github.io/steadline/">Steadline</a></b> · <a href="https://github.com/ShivamTrivedi95/steadline">code</a><br>One plan as a list, a board and a Gantt chart. Change the view, keep your place. The board and the Gantt are still early versions.</p>
+      <a href="https://shivamtrivedi95.github.io/steadline/"><img src="https://raw.githubusercontent.com/ShivamTrivedi95/steadline/main/docs/banner.png" alt="Steadline, one project plan in five views"></a>
+      <p><b><a href="https://shivamtrivedi95.github.io/steadline/">Steadline</a></b> · <a href="https://github.com/ShivamTrivedi95/steadline">code</a><br>One plan as a list, board, Gantt, calendar and workload. Change the view, keep your place. Each view is also a <a href="https://shivamtrivedi95.github.io/steadline/docs/">package for React apps</a>.</p>
     </td>
   </tr>
 </table>
